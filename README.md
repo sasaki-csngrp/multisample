@@ -9,3 +9,4 @@
 - [DOC3](DOC3.md): `/goal` の使い方
 - [DOC4](DOC4.md): `/loop` の使い方
 - [DOC5](DOC5.md): `/goal` と `/loop` の使い分け
+- [DOC6](DOC6.md): `/loop` の動作確認用
