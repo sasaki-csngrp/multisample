@@ -6,3 +6,6 @@
 
 - [DOC1](DOC1.md): タスクAが作成
 - [DOC2](DOC2.md): タスクBが作成
+- [DOC3](DOC3.md): `/goal` の使い方
+- [DOC4](DOC4.md): `/loop` の使い方
+- [DOC5](DOC5.md): `/goal` と `/loop` の使い分け
